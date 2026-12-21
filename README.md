@@ -2,7 +2,7 @@
 
 柴佳丽 / BAILU 的像素个人主页，展示个人项目和 MOSSLUME 游戏画面，包含可交互的 3D 掌机、滚动动效与图片画廊。
 
-在线访问：[BAILU-04.github.io/yemin-pixel-homepage](https://bailu-04.github.io/yemin-pixel-homepage/)
+在线访问：[bailu-04.github.io/yemin-pixel-homepage](https://bailu-04.github.io/yemin-pixel-homepage/)
 
 ## 本地预览
 
