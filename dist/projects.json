@@ -1,11 +1,10 @@
 {
   "person": {
     "name": "柴佳丽",
-    "alias": "Yemin",
+    "alias": "BAILU",
     "handle": "BAILU-04",
     "avatar": "avatar.png",
     "github": "https://github.com/BAILU-04",
-    "xiaohongshu": "https://www.xiaohongshu.com/user/profile/60bcd4b20000000001002d49",
     "intro": "你好，我是柴佳丽。做 macOS 工具、浏览器扩展和交互网页，把好奇心做成可以使用的作品。",
     "detail": "我也把界面经验整理成可复用的 Skill，偶尔做些小游戏。",
     "source": "https://github.com/BAILU-04/BAILU-04/blob/main/README.md"

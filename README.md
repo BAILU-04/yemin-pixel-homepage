@@ -1,6 +1,6 @@
-# Yemin Pixel Homepage
+# BAILU Pixel Homepage
 
-柴佳丽 / Yemin 的像素个人主页，展示个人项目和 MOSSLUME 游戏画面，包含可交互的 3D 掌机、滚动动效与图片画廊。
+柴佳丽 / BAILU 的像素个人主页，展示个人项目和 MOSSLUME 游戏画面，包含可交互的 3D 掌机、滚动动效与图片画廊。
 
 在线访问：[BAILU-04.github.io/yemin-pixel-homepage](https://bailu-04.github.io/yemin-pixel-homepage/)
 
@@ -29,6 +29,6 @@ GitHub Pages 发布 `dist/` 目录，仓库路径为 `/yemin-pixel-homepage/`。
 
 ## 来源与署名
 
-版式、像素装饰、Spline 原模型及原交互来自 [Pixel Player](https://pixel-player.webflow.io/)，原作者 [Zoe Tang](https://www.zoetang.work/)。本仓库是该参考站的个人化改造，不将原模型和装饰署名为 Yemin 原创，也不以本仓库授予第三方素材额外许可。
+版式、像素装饰、Spline 原模型及原交互来自 [Pixel Player](https://pixel-player.webflow.io/)，原作者 [Zoe Tang](https://www.zoetang.work/)。本仓库是该参考站的个人化改造，不将原模型和装饰署名为 BAILU 原创，也不以本仓库授予第三方素材额外许可。
 
-个人项目截图来自 Yemin 的原网站及对应项目；MOSSLUME 图片由 Yemin 提供并原样保留。Spline Runtime 2.0.111、Webflow、jQuery、Lenis 与 Draco 等保留各自权利和许可；字体 OFL 文本保留在 `dist/assets/`。动效说明见 [MOTION-NOTES.md](MOTION-NOTES.md)。
+个人项目截图来自 BAILU 的原网站及对应项目；MOSSLUME 图片由 BAILU 提供并原样保留。Spline Runtime 2.0.111、Webflow、jQuery、Lenis 与 Draco 等保留各自权利和许可；字体 OFL 文本保留在 `dist/assets/`。动效说明见 [MOTION-NOTES.md](MOTION-NOTES.md)。
